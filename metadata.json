@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Guru Ganti SK Jaya Baru",
+  "description": "Sistem Pengurusan Guru Ganti automatik dan bersepadu bagi Pengurusan Kurikulum SK Jaya Baru Kinabatangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
